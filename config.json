@@ -1,0 +1,173 @@
+{
+  "names": {
+    "sender": "swe ammu",
+    "receiver": "sharvan(mama)"
+  },
+  "theme": {
+    "primaryColor": "#ff7ab2",
+    "secondaryColor": "#ff4d8d",
+    "accentColor": "#ffc0cb",
+    "fontFamily": "Arial, sans-serif"
+  },
+  "content": {
+    "title": "Will you be my Valentine?",
+    "subtitle": "Choose wisely. (The \"No\" button is.. shy no va press panna kondruvan.)",
+    "yesButtonText": "YES ❤️",
+    "noButtonText": "NO 💔",
+    "successMessage": "💖 YAYYYYY!!! 💖",
+    "successSubtitle": "That's the best decision you've ever made option na illa unakku mama ❤️😘",
+    "giftsTitle": "💝 Your Valentine Gifts nanum gift tharuvane la 💝",
+    "giftsSubtitle": "Click here for the Valentine gifts, Mama",
+    "songsTitle": "Our Love Sounds Like This!🎵",
+    "photosTitle": "Every Moment with You!📸",
+    "letterTitle": "To the men I Love most!❤️",
+    "prosConsTitle": "Why You Should Choose me as Your Ammu ❤️",
+    "prosConsSubtitle": "Nothing!!!!"
+  },
+  "media": {
+    "mainBearGif": "/src/assets/cute-bear.gif",
+    "musicBearGif": "/src/assets/music-bear.gif",
+    "comfortBearGif": "/src/assets/comfort-bear.gif",
+    "kissBearGif": "/src/assets/kiss-bears.gif",
+    "photoBearGif": "/src/assets/photo-bear.gif",
+    "loveYouBearGif": "/src/assets/love-you-bear.gif",
+    "childGif": "/src/assets/child.gif",
+    "roseBearGif": "/src/assets/rose-bear.gif",
+    "cookBearGif": "/src/assets/cook-bear.gif",
+    "kissSingleBearGif": "/src/assets/kiss-bear.gif",
+    "leftButton": "/src/assets/left-button.png",
+    "rightButton": "/src/assets/right-button.png",
+    "envelopeSeal": "❤️"
+  },
+  "gifts": {
+    "gift1": "/src/assets/gift/gift1.jpg",
+    "gift2": "/src/assets/gift/gift2.jpg", 
+    "gift3": "/src/assets/gift/gift3.jpg"
+  },
+  "couplePhotos": [
+    {
+      "image": "/src/assets/couple_photo/couple_photo_1.jpg",
+      "caption": "Our first special moment together"
+    },
+    {
+      "image": "/src/assets/couple_photo/couple_photo_2.jpg", 
+      "caption": "Cooking memories together"
+    },
+    {
+      "image": "/src/assets/couple_photo/couple_photo_3.jpg",
+      "caption": "Our working together moments"
+    },
+    {
+      "image": "/src/assets/couple_photo/couple_photo_4.jpg",
+      "caption": "officially we made for each other"
+    },
+    {
+      "image": "/src/assets/couple_photo/couple_photo_5.jpg",
+      "caption": "1st Valentine's day after marriage"
+    },
+    {
+      "image": "/src/assets/couple_photo/couple_photo_6.jpg",
+      "caption": "my birthday after marriage"
+    }
+  ],
+  "prosCons": [
+    {
+      "gif": "/src/assets/cook-bear.gif",
+      "text": "I'll cook your fav food like it's my love language 🍳"
+    },
+    {
+      "gif": "/src/assets/comfort-bear.gif", 
+      "text": "Unlimited comfort and care"
+    },
+    {
+      "gif": "/src/assets/cute-bear.gif",
+      "text": "I listen… like actually listen"
+    },
+    {
+      "gif": "/src/assets/kiss-bears.gif",
+      "text": "Unlimited hugs & kisses\n(non-negotiable 😏)"
+    },
+    {
+      "gif": "/src/assets/photo-bear.gif",
+      "text": "Your personal photographer for all the cute moments 📸"
+    },
+    {
+      "gif": "/src/assets/music-bear.gif",
+      "text": "Live singing performances… just for you 🎶😉"
+    }
+  ],
+  "songs": [
+    {
+      "id": 1,
+      "title": "Oru Maalai",
+      "duration": "3:37",
+      "album": "Ghajini",
+      "artist": "",
+      "cover": "/src/assets/album-covers/ghajini.jpg",
+      "audio": "/src/assets/songs/Oru-Maalai.mp3"
+    },
+    {
+      "id": 2,
+      "title": "Agasatha",
+      "duration": "4:59", 
+      "album": "Cuckoo",
+      "artist": "",
+      "cover": "/src/assets/album-covers/cuckoo.jpg",
+      "audio": "/src/assets/songs/agasatha.mp3"
+    },
+    {
+      "id": 3,
+      "title": "Unakagathanae",
+      "duration": "04:51",
+      "album": "Katradhu Tamizh",
+      "artist": "",
+      "cover": "/src/assets/album-covers/katradhu-tamizh.jpg",
+      "audio": "/src/assets/songs/unakagathanae.mp3"
+    },
+    {
+      "id": 4,
+      "title": "Aasa Orave",
+      "duration": "3:45",
+      "album": "Lubber Panthu",
+      "artist": "",
+      "cover": "/src/assets/album-covers/aasa_orave.jpg",
+      "audio": "/src/assets/songs/Aasa-Orave.mp3"
+    },
+    {
+      "id": 5,
+      "title": "Kadhal Kanave",
+      "duration": "4:08",
+      "album": "Mundasupatti",
+      "artist": "",
+      "cover": "/src/assets/album-covers/mundasupatti.jpg",
+      "audio": "/src/assets/songs/kadhal-kanave.mp3"
+    }
+  ],
+  "letter": {
+    "title": "oii mama,",
+    "content": [
+      "unna mudhal thadava paatha andha moment enakku innum nalla nyabagam iruku. I was so, so shy on that day! Correct-ah sollanum na, un munnadi thala nimindhu paaka kooda enakku vekkama irundhuchi.
+​Looking back at these 10 years, evlo azhagana journey la? From being that shy girl to becoming the mother of our kutti angel Shrija, namma life romba munaadi poiruchu, but un mela iruka anbu mattum innum adhigamaite dhaan pogudhu.
+​Thank you for being the best husband and the most amazing Appa.
+​Life-la enna kastam vandhalum, I will always be there for you. Ennoda support unakku eppovumae irukum. Till my very last breath, I will love you more than words can express.
+​I love you so much, Mama! Nee dhaan en ulagam.",
+      "You saw me grow from a shy girl to a strong amma. 
+       I saw you grow from a careless boy to a man/appa with dreams.",
+      "You are my favorite part of every moment, and the best thing that ever happened to me."
+    ],
+    "signature": "Forever yours,\nswe@ammu"
+  },
+  "navigation": {
+    "backToLove": "Back to Love",
+    "backToGifts": "Back to Gifts",
+    "backToPhotos": "Back to Photos",
+    "backToSongs": "Back to Songs",
+    "backToLetter": "Back to Letter"
+  },
+  "tooltips": {
+    "previous": "Previous",
+    "next": "Next",
+    "play": "Play",
+    "pause": "Pause"
+  }
+}
